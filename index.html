@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>OBMC Enroll Now</title>
+
+
+       <!-- CSS -->
+   <link rel="stylesheet" href="style.css">
+
+
+   <!-- BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body>
+
+
+<header class="header">
+
+      <nav class="navbar navbar-expand-sm navbar-light bg-light">
+          <div class="container-fluid">
+      
+           <div class="logo">
+           <img src="oblogo.png" class="my-logo" alt="logo" width="60px">
+       </div>              
+      
+       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+                  <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="mynavbar">
+                  <ul class="navbar-nav me-auto">
+                      <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+                      <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                      <li class="nav-item"><a class="nav-link" href="enroll.html">Enroll</a></li>
+                      <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                  </ul>
+
+                  <form class="d-flex">
+                       <div class="input-group">
+                       <input type="text" class="form-control" placeholder="Search">
+                       </div>
+                      <button class="btn btn-info m-1 text-white" type="button">Search</button>
+                  </form>
+              </div>
+          </div>
+      </nav>
+   </header>
+
+    <div class="tap">
+       <h1><strong>ENROLL NOW!</strong></h1>
+       <p>Fill out the form below to enroll in the upcoming academic school year.</p>
+   </div>
+
+
+   <div class="cta mb-5">
+       <div class="row">
+
+        <!-- START OF FORMS -->
+        <div class="col">
+        <div class="container bg-light p-4 mt-5 mb-5 rounded shadow-sm">
+    
+      <!-- STUDENT INFO -->
+      <div class="card shadow-sm mb-4">
+        <div class="card-body p-4">
+          <h4 class="card-title mb-3"><strong>Student Information</strong></h4>
+
+        <div class="row g-3">
+        <div class="col-md-6">
+            <label for="first-name" class="form-label">First name:</label>
+            <input type="text" class="form-control" id="first-name" placeholder="First Name" name="first_name">
+        </div>
+
+            <div class="col-md-6">
+              <label for="last-name" class="form-label">Last name:</label>
+              <input type="text" class="form-control" id="last-name" placeholder="Surname" name="last_name">
+            </div>
+          </div>
+
+          <div class="row g-3 mt-1">
+            <div class="col-md-4">
+              <label for="birthday" class="form-label">Birth date:</label>
+              <input type="date" class="form-control" id="birthday" name="birthday">
+            </div>
+
+            <div class="col-md-4">
+              <label for="gender" class="form-label">Gender:</label>
+              <select class="form-select" name="gender" id="gender">
+                <option selected>Select...</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+              </select>
+            </div>
+
+            <div class="col-md-4">
+              <label for="grade-level" class="form-label">Grade level:</label>
+              <select class="form-select" name="grade_level" id="grade-level">
+                <option selected>Select...</option>
+                <option value="casa">CASA (Kindergarten)</option>
+                <option value="primary">Primary (1-3)</option>
+                <option value="intermediate">Intermediate (4-6)</option>
+                <option value="jhs">Junior High School (7-10)</option>
+                <option value="shs">Senior High School (11-12)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+        <!-- END OF STUDENT INFORMATION -->
+
+      <!-- CONTACT-->
+        <div class="card shadow-sm mb-4">
+        <div class="card-body p-4">
+            <h4 class="card-title mb-3"><strong>Contact Details</strong></h4>
+
+        <div class="row g-3">
+        <div class="col-md-12">
+            <label for="email" class="form-label">Email:</label>
+            <input type="email" class="form-control" id="email" placeholder="student@example.com" name="email">
+        </div>
+
+        <div class="col-md-12">
+            <label for="phone" class="form-label">Enter your phone number:</label>
+            <input class="form-control" type="tel" id="phone" name="phone" pattern="[0-9]{4}-[0-9]{3}-[0-9]{3}" placeholder="0912-345-678">
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- END CONTACT -->
+
+      <!-- CARD 3: EXTRA INFO -->
+        <div class="card shadow-sm mb-4">
+        <div class="card-body p-4">
+            <h4 class="card-title mb-3"><strong>Other Information</strong></h4>
+            <label class="form-label d-block">Mode of Learning:</label>
+
+        <div class="form-check">
+            <input class="form-check-input" type="radio" name="learning_mode" id="f2f" value="f2f">
+            <label class="form-check-label" for="f2f">Face-to-Face</label>
+        </div>
+
+        <div class="form-check mb-3">
+            <input class="form-check-input" type="radio" name="learning_mode" id="online" value="online" checked>
+            <label class="form-check-label" for="online">Online Learning</label>
+        </div>
+
+          <hr>
+
+          <div class="form-check mt-3">
+            <input class="form-check-input" type="checkbox" name="confirm" id="confirm" value="confirm">
+            <label class="form-check-label" for="confirm">I hereby certify that I have read and fully understood all instructions regarding my application and the documents submitted herein are correct and complete. I understand that any incomplete and inaccurate information could be prejudicial to my admission. If accepted as a student of O.B. Montessori Center, I agree to abide by all its policies and regulations.</label>
+          </div>
+          
+        </div>
+      </div>
+      <!-- END EXTRA INFO -->
+
+      <!-- SUBMIT BUTTON -->
+      <div class="d-grid">
+        <button class="btn btn-info text-white py-2" type="submit">Submit Application</button>
+      </div>
+
+    </form>
+  </div>
+</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- END FORMS -->
+</body>
+
+
+<footer class="footer">
+  <p>© 2026 O.B. Montessori Center. All Rights Reserved.</p>
+</footer>
+
+
+</html>
